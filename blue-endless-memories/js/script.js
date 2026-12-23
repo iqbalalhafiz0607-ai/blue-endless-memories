@@ -41,6 +41,7 @@ const backToMemories = document.getElementById("backToMemories");
 
 const backgroundMusic = document.getElementById("backgroundMusic");
 const musicToggle = document.getElementById("musicToggle");
+const backToSecret = document.getElementById("backToSecret");
 
 
 
@@ -688,5 +689,12 @@ hiddenStars.forEach(function(star) {
 if (continueToFinal) {
     continueToFinal.addEventListener("click", function() {
         showPage(finalSurprisePage);
+    });
+}
+
+// BACK TO SECRET MESSAGE
+if (backToSecret) {
+    backToSecret.addEventListener("click", function() {
+        showPage(secretMessagePage);
     });
 }
