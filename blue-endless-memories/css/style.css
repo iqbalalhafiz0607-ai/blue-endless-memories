@@ -1560,3 +1560,251 @@ button:hover {
         transition: none;
     }
 }
+
+
+/* =================================
+   SURPRISE GIFT BOX
+================================= */
+
+.gift-container {
+    min-height: 100vh;
+    padding: 100px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.gift-heading {
+    margin-bottom: 45px;
+}
+
+.gift-heading > p:first-child {
+    color: #73c8ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.gift-heading h1 {
+    font-size: clamp(35px, 7vw, 60px);
+    margin-bottom: 15px;
+}
+
+.gift-heading h1 span {
+    color: #70c7ff;
+    text-shadow: 0 0 20px #258bdc;
+}
+
+.gift-heading > p:last-child {
+    color: #b8d8f5;
+    line-height: 1.7;
+}
+
+/* Gift Box Wrapper */
+
+.gift-box-wrapper {
+    width: 230px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 900px;
+    margin: 20px auto 35px;
+}
+
+.gift-box {
+    width: 170px;
+    height: 150px;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: giftFloat 3s ease-in-out infinite;
+}
+
+/* Gift Body */
+
+.gift-body {
+    position: absolute;
+    width: 170px;
+    height: 115px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(
+        135deg,
+        #164b82,
+        #0a2850,
+        #071a38
+    );
+    border: 2px solid #58baff;
+    border-radius: 5px;
+    box-shadow:
+        0 0 20px #238bdc,
+        inset 0 0 20px #163e68;
+}
+
+.gift-ribbon {
+    position: absolute;
+    width: 27px;
+    height: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        90deg,
+        #53b9ff,
+        #b5e5ff,
+        #53b9ff
+    );
+}
+
+/* Gift Lid */
+
+.gift-lid {
+    position: absolute;
+    width: 190px;
+    height: 35px;
+    top: 20px;
+    left: -10px;
+    z-index: 2;
+    background: linear-gradient(
+        135deg,
+        #267fc0,
+        #0c3c70,
+        #174e84
+    );
+    border: 2px solid #8bd5ff;
+    border-radius: 5px;
+    transform-origin: left bottom;
+    transition: transform 1s ease;
+    box-shadow: 0 0 15px #258bdc;
+}
+
+.gift-lid .gift-ribbon {
+    width: 27px;
+}
+
+.gift-bow {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+}
+
+/* Hover Effect */
+
+.gift-box-wrapper:hover .gift-box {
+    filter: drop-shadow(0 0 20px #39aaff);
+}
+
+/* Open Animation */
+
+.gift-box.opened .gift-lid {
+    transform: rotate(-110deg) translateY(-15px);
+}
+
+.gift-box.opened {
+    animation: giftOpen 0.8s ease forwards;
+}
+
+@keyframes giftFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes giftOpen {
+    to {
+        transform: translateY(-10px) scale(1.05);
+    }
+}
+
+/* Gift Instruction */
+
+.gift-instruction {
+    color: #a9d9ff;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Gift Message */
+
+.gift-message {
+    width: min(100%, 650px);
+    padding: 30px 25px;
+    margin: 20px auto;
+    background: rgba(10, 38, 75, 0.75);
+    border: 1px solid rgba(112, 199, 255, 0.4);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(35, 139, 220, 0.2);
+    animation: giftReveal 1s ease both;
+}
+
+.gift-message-decoration {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.gift-message-label {
+    color: #80ceff;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.gift-message h2 {
+    font-size: clamp(22px, 5vw, 32px);
+    margin-bottom: 15px;
+}
+
+.gift-message h3 {
+    color: #85d0ff;
+    font-size: clamp(15px, 3vw, 19px);
+    margin-bottom: 15px;
+}
+
+.gift-message p {
+    color: #d6eaff;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.birthday-emojis {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+@keyframes giftReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .gift-container {
+        padding: 80px 18px 45px;
+    }
+
+    .gift-box-wrapper {
+        transform: scale(0.9);
+        margin: 5px auto 25px;
+    }
+
+    .gift-message {
+        padding: 25px 18px;
+    }
+}

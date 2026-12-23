@@ -10,6 +10,15 @@ const welcomePage = document.getElementById("welcomePage");
 const birthdayPage = document.getElementById("birthdayPage");
 const memoriesPage = document.getElementById("memoriesPage");
 const letterPage = document.getElementById("letterPage");
+const giftPage = document.getElementById("giftPage");
+const secretMessagePage = document.getElementById("secretMessagePage");
+const finalSurprisePage = document.getElementById("finalSurprisePage");
+const continueToGift = document.getElementById("continueToGift");
+const openGiftBox = document.getElementById("openGiftBox");
+const giftBox = document.getElementById("giftBox");
+const giftInstruction = document.getElementById("giftInstruction");
+const giftMessage = document.getElementById("giftMessage");
+const continueToSecret = document.getElementById("continueToSecret");
 
 const passwordInput = document.getElementById("password");
 const message = document.getElementById("message");
@@ -27,6 +36,7 @@ const backgroundMusic = document.getElementById("backgroundMusic");
 const musicToggle = document.getElementById("musicToggle");
 
 
+
 // =================================
 // NAVIGASI HALAMAN
 // =================================
@@ -38,7 +48,10 @@ function showPage(page) {
         welcomePage,
         birthdayPage,
         memoriesPage,
-        letterPage
+        letterPage,
+        giftPage,
+        secretMessagePage,
+        finalSurprisePage
     ];
 
     pages.forEach(item => {
@@ -298,6 +311,7 @@ if (openLetterButton) {
 
             letterContent.hidden = false;
             backToMemories.hidden = false;
+            continueToGift.hidden = false;
 
         }, 700);
 
@@ -314,6 +328,18 @@ if (backToMemories) {
 
     backToMemories.addEventListener("click", function() {
         showPage(memoriesPage);
+    });
+
+}
+
+// =================================
+// LETTER -> GIFT BOX
+// =================================
+
+if (continueToGift) {
+
+    continueToGift.addEventListener("click", function() {
+        showPage(giftPage);
     });
 
 }
@@ -561,4 +587,54 @@ function handleSwipe() {
         // Geser ke kanan: foto sebelumnya
         showPreviousMemory();
     }
+}
+
+// =================================
+// SURPRISE GIFT BOX
+// =================================
+
+if (openGiftBox) {
+
+    openGiftBox.addEventListener("click", function() {
+
+        if (!giftBox || !giftMessage) return;
+
+        // Animasi membuka kotak
+        giftBox.classList.add("opened");
+
+        // Sembunyikan instruksi dan tombol
+        openGiftBox.hidden = true;
+
+        if (giftInstruction) {
+            giftInstruction.hidden = true;
+        }
+
+        // Tampilkan pesan setelah animasi
+        setTimeout(function() {
+
+            giftMessage.hidden = false;
+
+            if (continueToSecret) {
+                continueToSecret.hidden = false;
+            }
+
+        }, 1000);
+
+    });
+
+}
+
+
+// =================================
+// GIFT BOX -> SECRET MESSAGE
+// =================================
+
+if (continueToSecret) {
+
+    continueToSecret.addEventListener("click", function() {
+
+        showPage(secretMessagePage);
+
+    });
+
 }
