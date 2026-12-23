@@ -20,6 +20,13 @@ const giftInstruction = document.getElementById("giftInstruction");
 const giftMessage = document.getElementById("giftMessage");
 const continueToSecret = document.getElementById("continueToSecret");
 
+// SECRET MESSAGE - STAR HUNT
+const hiddenStars = document.querySelectorAll(".hidden-star");
+const starProgress = document.getElementById("starProgress");
+const secretMessage = document.getElementById("secretMessage");
+const continueToFinal = document.getElementById("continueToFinal");
+
+
 const passwordInput = document.getElementById("password");
 const message = document.getElementById("message");
 
@@ -637,4 +644,49 @@ if (continueToSecret) {
 
     });
 
+}
+
+
+/* =================================
+   SECRET MESSAGE - STAR HUNT
+================================= */
+
+let foundStars = 0;
+
+hiddenStars.forEach(function(star) {
+    star.addEventListener("click", function() {
+
+        // Cegah bintang dihitung dua kali
+        if (star.classList.contains("found")) {
+            return;
+        }
+
+        // Tandai bintang sudah ditemukan
+        star.classList.add("found");
+        star.disabled = true;
+
+        foundStars++;
+
+        // Update jumlah bintang
+        starProgress.textContent =
+            `Bintang ditemukan: ${foundStars} / 3`;
+
+        // Jika semua bintang ditemukan
+        if (foundStars === 3) {
+
+            setTimeout(function() {
+                secretMessage.hidden = false;
+                continueToFinal.hidden = false;
+            }, 700);
+
+        }
+
+    });
+});
+
+// MENUJU FINAL SURPRISE
+if (continueToFinal) {
+    continueToFinal.addEventListener("click", function() {
+        showPage(finalSurprisePage);
+    });
 }
