@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1D3A">
+
+    <title>Blue Endless Memories 🤍</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loadingScreen" class="loading-screen">
+    <div class="loading-content">
+        <div class="loading-heart">♡</div>
+
+        <h1>Blue Endless Memories</h1>
+
+        <p>A little world made just for you 🤍</p>
+
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
+
+        <span>Preparing your memories...</span>
+    </div>
+</div>
+
+
+    <div class="stars"></div>
+
+    <!-- PASSWORD PAGE -->
+    <main id="passwordPage" class="password-container">
+
+        <div class="heart">🤍</div>
+        <p class="subtitle">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>Something Special<br>Is Waiting For You</h1>
+
+        <p class="description">
+            Ada kejutan kecil yang sudah disiapkan.
+            Masukkan password untuk membukanya.<br>Password: fizndyta
+        </p>
+
+        <form id="passwordForm">
+            <input type="password" id="password"
+                placeholder="Masukkan password..." required>
+
+            <button type="submit">Masuk untuk melihat kejutan ✨</button>
+        </form>
+
+        <p id="message" aria-live="polite"></p>
+        <div class="footer">Made with love 🤍</div>
+
+    </main>
+
+
+    <!-- WELCOME PAGE -->
+    <main id="welcomePage" class="welcome-container" hidden>
+
+        <div class="welcome-content">
+
+            <div class="welcome-heart">🤍</div>
+
+            <p class="subtitle">A LITTLE SURPRISE FOR YOU</p>
+
+            <h1 class="typing-text" id="welcomeTitle">
+            Alloww Sayangg 🫶🏻
+            </h1>
+
+            <h2 class="typing-text" id="welcomeSubtitle">
+                Today is all about you.
+            </h2>
+
+            <div class="welcome-decoration">✨ 🌙 ✨</div>
+
+            <p class="welcome-description">
+                I made something special just for you.
+                Semoga hari ini menjadi salah satu
+                hari terindah dalam hidup kamu sayang.
+            </p>
+
+            <p class="welcome-footer">With love, always. 🤍</p>
+
+            <button id="continueButton" class="continue-button">
+                klik dong sayangg ✨
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- BIRTHDAY PAGE -->
+    <main id="birthdayPage" class="birthday-container" hidden>
+
+        <div class="birthday-content">
+
+            <p class="birthday-date">25 DECEMBER 🥳</p>
+
+            <div class="birthday-emoji">🎂</div>
+
+            <p class="birthday-subtitle">
+                TODAY IS YOUR SPECIAL DAY
+            </p>
+
+            <h1>
+                Happy Birthday,
+                <span>Sayangg ku🥳!</span>
+            </h1>
+
+            <p class="birthday-message">
+                Selamat ulang tahun, Sayanggg..!!!🥳🤍
+
+                Yeyyyy sudahh 17 nihh sayangg ku
+                Semoga setiap langkah kamu selalu dipenuhi
+                kebahagiaan, kesehatan, dan hal-hal indah ya sayang.
+
+                Terima kasih sudah menjadi seseorang
+                yang begitu berarti bagi hidup ku,
+                jangan pernah bosan sama aku ya sayang.
+            </p>
+
+            <div class="birthday-decoration">
+                🎈 ✨ 🎉 ✨ 🎈
+            </div>
+
+            <p class="birthday-closing">
+                May all your dreams come true. 🤍
+            </p>
+
+            <button id="giftButton" class="gift-button">
+                Coba kamu klik ini sayang 😁
+            </button>
+
+        </div>
+
+    </main>
+    
+
+<!-- OUR MEMORIES PAGE -->
+<main id="memoriesPage" class="memories-container" hidden>
+
+    <div class="memories-content">
+
+        <p class="memories-subtitle">Allloww sayanggg lihat ada beberapa kenangan kita sayangg ☺️</p>
+
+        <h1>Our <span>Memories</span> 🤍</h1>
+
+        <p class="memories-description">
+            Beberapa momen sederhana yang akan selalu menjadi kenangan.<br>
+            Hehehe maaf kalo jelek ya sayangg 🙏🏻<br>
+
+            Oiya foto nya bisa di klik loh sayangg
+        </p>
+
+        <div class="memory-gallery">
+
+        <div class="memory-card">
+        <img src="assets/images/foto1.jpg" alt="Kenangan pertama">
+
+        <p>Momen kita bersama 🤍</p>
+
+            <div class="memory-description"
+                data-title="Kenangan saat SMP"
+                data-story="Momen pertama kita fotbar di SMP setelah, acara kelulusan kakak kelas mungkin kalo kamu
+                nggak ngajak fotbar kita nggak akan dapet moment ini, nggak terasa sekarang udah mau lulus sekolah aja kita sayang hehehe 😁.">
+            </div>
+        </div>
+
+            <div class="memory-card">
+        <img src="assets/images/foto7.jpg" alt="Kenangan pertama">
+
+        <p>Momen kita bersama 🤍</p>
+
+            <div class="memory-description"
+                data-title="Setelah dan sebelum LDR lagi"
+                data-story="Moment ini adalah momen di mana kita ketemu setelah asing selama dua tahun, dan setelah LDR selama dua bulan dan akan LDR lagi nggak nyangka LDR nya nyampek dua tahun sayang, tapi maaf kalo foto nya jelek ya sayang 🙏.">
+            </div>
+        </div>
+
+            <div class="memory-card">
+        <img src="assets/images/foto8.jpg" alt="Kenangan pertama">
+
+        <p>Momen kita bersama 🤍</p>
+
+            <div class="memory-description"
+                data-title="Ini juga sayangg"
+                data-story="Ini adalah di saat di mana ketika ketika sedang melihat wawak-wawak yang naik kereta trus aku
+                bilang wak ban nya muter trus kita ketawa hehehe 😁.">
+            </div>
+        </div>
+
+            <div class="memory-card">
+        <img src="assets/images/foto5.jpg" alt="Kenangan pertama">
+
+        <p>Momen kita bersama 🤍</p>
+
+            <div class="memory-description"
+                data-title="Syiumann maniss"
+                data-story="Ini adalah momen di mana aku syium kamu secara tiba tiba sayang dan kamu kagett trusss kamu saltingg,
+                dan ini adalah momen favorit ku sayangg hehehe 😁.">
+            </div>
+        </div>
+
+            <div class="memory-card">
+        <img src="assets/images/foto4.jpg" alt="Kenangan pertama">
+
+        <p>Momen kita bersama 🤍</p>
+
+            <div class="memory-description"
+                data-title="Menatap kamera"
+                data-story="Ini adalah momen kita saling menatap kamera satu sama lain dengan muka cemberut, tapii ituu lusyuuk sayangg.">
+            </div>
+        </div>
+
+        <div class="memory-card">
+        <img src="assets/images/foto6.jpg" alt="Kenangan pertama">
+
+        <p>Momen kita bersama 🤍</p>
+
+            <div class="memory-description"
+                data-title="syiuman manis lagii"
+                data-story="Ini jugaa momen dimana aku ciumm kening sayangg dan aku sangat syukaaaa sekalii syiumm sayangg hehehe, sebener nya part dimana aku syium sayang itu banyak tapi nggak ke foto hehehe.">
+            </div>
+        </div>
+
+        </div>
+
+        <p class="memories-footer">
+            Setiap cerita indah selalu punya awal. Dan aku bersyukur bisa menyimpan momen ini sebagai salah satu kenangan terindah 
+        </p>
+        <button id="openSpecialLetter" class="continue-button">
+    Baca Surat Spesial ini sayangg 💌
+</button>
+    </div>
+    
+</main>
+
+
+<!-- MEMORY LIGHTBOX -->
+<div id="memoryLightbox" class="memory-lightbox" hidden>
+
+    <button
+        type="button"
+        id="closeLightbox"
+        class="lightbox-close"
+        aria-label="Tutup foto"
+    >×</button>
+
+    <button
+        type="button"
+        id="prevMemory"
+        class="lightbox-nav lightbox-prev"
+        aria-label="Foto sebelumnya"
+    >&#10094;</button>
+
+    <div class="lightbox-content">
+
+    <div class="lightbox-photo">
+        <img id="lightboxImage" src="" alt="Foto kenangan">
+    </div>
+
+    <div class="lightbox-description">
+        <span class="lightbox-label">OUR MEMORIES 🤍</span>
+
+        <h2 id="lightboxTitle">Our First Moment</h2>
+
+        <p id="lightboxCaption"></p>
+
+        <span id="lightboxCounter"></span>
+    </div>
+
+</div>
+
+    <button
+        type="button"
+        id="nextMemory"
+        class="lightbox-nav lightbox-next"
+        aria-label="Foto berikutnya"
+    >&#10095;</button>
+
+</div>
+
+
+<!-- SPECIAL LETTER PAGE -->
+<main id="letterPage" class="letter-container" hidden>
+
+    <div class="letter-heading">
+        <p>A LITTLE LETTER FOR YOU 🤍</p>
+        <h1>My Special <span>Letter</span></h1>
+        <p>There are some words I want you to read...</p>
+    </div>
+
+    <div class="envelope-wrapper" id="envelopeWrapper">
+
+        <div class="envelope">
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-body">
+                <div class="envelope-heart">🤍</div>
+                <p>For My Favorite Person</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button id="openLetterButton" class="letter-button">
+        Bukaa surat nya sayang 💌
+    </button>
+
+    <div id="letterContent" class="letter-paper" hidden>
+
+        <div class="letter-top">🤍</div>
+
+        <p class="letter-date">25 December 2026</p>
+
+        <h2>Alllowww sayangggg kuu <br>
+            Happy Birthday, Sayangg!! 🥳</h2>
+
+        <p>Dear My Special Person,</p>
+
+        <p>
+            First of all, happy birthday to you!🎉🥳<br>
+            Selamat bertambah usia, Sayang.🤍
+        </p>
+
+        <p>
+            Akuu harap part baru dalam hidup kamu ini
+            membawa kebahagiaan yang tiada habisnya, momen-momen indah yang selalu datang,
+            serta alasan yang tak terhitung jumlahnya untuk tetap tersenyum ☺️.
+        </p>
+
+        <p>
+            Semoga setiap langkah kamu selalu diberikan
+            kemudahan, kesehatan, dan keberkahan.
+            Jangan pernah berhenti mengejar semua
+            impian yang kamu miliki ya sayangg.
+        </p>
+
+        <p>
+            Thank you for being part of my story.
+            Terima kasih sudah menghadirkan banyak
+            kenangan indah yang akan selalu aku ingat sayangg.
+        </p>
+
+        <p>
+            Teruslah bersinar, teruslah tersenyum, dan jadilah
+            diri sendiri. Kamu layak mendapatkan segala
+            hal indah di dunia ini sayangg.
+        </p>
+
+        <h3>With love, Pasyall kamu yang ganteng.🤍</h3>
+
+        <div class="letter-decoration">🤍 🫶🏻 🎉 🥳 🫶🏻 🤍</div>
+
+    </div>
+    
+
+    <button
+    type="button"
+    id="backToMemories"
+    class="letter-button"
+    hidden>
+    Lihat Kenangan Kita 📸
+</button>
+</main>
+
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="assets/music/music2.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+</audio>
+
+<!-- FLOATING MUSIC BUTTON -->
+<button
+    type="button"
+    id="musicToggle"
+    class="music-toggle"
+    hidden
+>
+    Putar Musik
+</button>
+
+<!-- JAVASCRIPT: cukup satu kali -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
+
