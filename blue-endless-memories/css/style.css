@@ -1879,3 +1879,232 @@ button:hover {
 .hidden-star:disabled {
     cursor: default;
 }
+
+
+/* =========================================
+   SECRET MESSAGE - LAYOUT REFINEMENT
+========================================= */
+
+.secret-container {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 20px 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.secret-heading {
+    width: min(100%, 750px);
+    margin: 0 auto 25px;
+}
+
+.secret-heading > p:first-child {
+    color: #80ceff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.secret-heading h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.secret-heading > p:last-child {
+    color: #c5e3ff;
+    line-height: 1.7;
+}
+
+.star-hunt-area {
+    width: min(100%, 600px);
+    margin: 15px auto;
+}
+
+.star-progress {
+    margin: 15px auto 30px;
+    color: #b9e1ff;
+    font-weight: 600;
+}
+
+.secret-message {
+    width: min(100%, 760px);
+    margin: 25px auto;
+    padding: 35px;
+    background: rgba(5, 28, 58, 0.75);
+    border: 1px solid rgba(112, 199, 255, 0.4);
+    border-radius: 22px;
+    box-shadow: 0 0 35px rgba(35, 139, 220, 0.18);
+    animation: giftReveal 1s ease both;
+}
+
+.secret-decoration {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.secret-label {
+    color: #80ceff;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.secret-message h2 {
+    font-size: clamp(22px, 4vw, 30px);
+    margin-bottom: 25px;
+}
+
+.secret-letter {
+    text-align: left;
+    color: #dceeff;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.secret-letter p {
+    margin-bottom: 18px;
+}
+
+#continueToFinal {
+    width: fit-content;
+    min-width: 230px;
+    max-width: 100%;
+    margin: 15px auto 0;
+    padding: 15px 28px;
+}
+
+
+/* =========================================
+   FINAL SURPRISE - LAYOUT REFINEMENT
+========================================= */
+
+.final-container {
+    min-height: 100vh;
+    width: 100%;
+    padding: 100px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.final-heading {
+    width: min(100%, 750px);
+    margin: 0 auto 30px;
+}
+
+.final-heading > p {
+    color: #80ceff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.final-heading h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.2;
+}
+
+.final-heading h1 span {
+    color: #80ceff;
+}
+
+.final-message {
+    width: min(100%, 760px);
+    margin: 0 auto;
+    padding: 35px;
+    background: rgba(5, 28, 58, 0.78);
+    border: 1px solid rgba(112, 199, 255, 0.4);
+    border-radius: 22px;
+    box-shadow: 0 0 35px rgba(35, 139, 220, 0.2);
+    animation: giftReveal 1s ease both;
+}
+
+.final-decoration {
+    font-size: 24px;
+    margin: 12px 0 20px;
+}
+
+.final-message h2 {
+    font-size: clamp(21px, 4vw, 28px);
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.final-message > p:not(.final-emojis) {
+    color: #dceeff;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.final-divider {
+    width: 65%;
+    height: 1px;
+    margin: 28px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #80ceff,
+        transparent
+    );
+}
+
+.final-message .final-birthday,
+.final-message .final-wish {
+    color: #a8dcff;
+    margin: 20px 0 12px;
+}
+
+.final-emojis {
+    font-size: 23px;
+    line-height: 1.8;
+    margin: 12px 0 20px;
+}
+
+.final-footer {
+    color: #b9dcfa;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+    .secret-container,
+    .final-container {
+        padding: 85px 16px 45px;
+    }
+
+    .secret-message,
+    .final-message {
+        padding: 24px 18px;
+        border-radius: 18px;
+    }
+
+    .secret-letter,
+    .final-message > p:not(.final-emojis) {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    #continueToFinal {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .final-divider {
+        width: 85%;
+    }
+}
+
