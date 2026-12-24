@@ -2171,3 +2171,64 @@ button:hover {
     padding: 12px 28px;
     text-align: center;
 }
+
+/* =================================
+   NAILONG LETTER DECORATION
+================================= */
+
+.letter-paper {
+    position: relative;
+    overflow: visible;
+}
+
+.nailong-sticker {
+    position: absolute;
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    z-index: 5;
+    pointer-events: none;
+    animation: nailongFloat 3s ease-in-out infinite;
+}
+
+/* NAILONG KIRI ATAS */
+.nailong-wave {
+    top: -65px;
+    left: -75px;
+    transform: rotate(-8deg);
+}
+
+/* NAILONG KANAN BAWAH */
+.nailong-hoodie {
+    right: -75px;
+    bottom: -65px;
+    animation-delay: 1.5s;
+}
+
+/* ANIMASI MELAYANG */
+@keyframes nailongFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -12px;
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .nailong-sticker {
+        width: 85px;
+    }
+
+    .nailong-wave {
+        top: -45px;
+        left: -25px;
+    }
+
+    .nailong-hoodie {
+        right: -25px;
+        bottom: -45px;
+    }
+}
