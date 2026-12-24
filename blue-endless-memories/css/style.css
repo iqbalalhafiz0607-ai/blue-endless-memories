@@ -2391,12 +2391,12 @@ button:hover {
 }
 
 .memory-card.memory-card-nailong img.memory-nailong {
-    position: absolute;
-    width: 32px !important;
-    max-width: 32px;
+    width: 65px !important;
+    max-width: 65px;
     height: auto;
     object-fit: contain;
     z-index: 20;
+    position: absolute;
     pointer-events: none;
     animation: nailongFloat 3s ease-in-out infinite;
 }
@@ -2417,7 +2417,7 @@ button:hover {
 /* RESPONSIVE */
 @media (max-width: 600px) {
     .memory-card.memory-card-nailong img.memory-nailong {
-        width: 28px !important;
-        max-width: 28px;
+        width: 52px !important;
+        max-width: 52px;
     }
 }
