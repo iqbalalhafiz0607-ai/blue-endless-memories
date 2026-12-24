@@ -2135,3 +2135,18 @@ button:hover {
     box-shadow: 0 0 20px rgba(112, 199, 255, 0.5);
     transform: translateY(-3px);
 }
+
+/* TOMBOL KEMBALI SEMUA HALAMAN */
+.page-back-button {
+    display: block;
+    width: fit-content;
+    min-width: 150px;
+    margin: 25px auto;
+    padding: 12px 30px;
+
+    text-align: center;
+    border-radius: 30px;
+
+    position: relative;
+    z-index: 10;
+}
