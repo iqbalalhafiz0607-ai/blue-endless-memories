@@ -2353,15 +2353,15 @@ button:hover {
     animation: nailongFloat 3s ease-in-out infinite;
 }
 
-/* KIRI ATAS */
+/* NAILONG KIRI ATAS */
 .memories-nailong-wave {
     top: 100px;
-    left: -120px;
+    left: -55px;
 }
 
-/* KANAN BAWAH */
+/* NAILONG KANAN BAWAH */
 .memories-nailong-hoodie {
-    right: -120px;
+    right: -55px;
     bottom: 50px;
     animation-delay: 1.5s;
 }
@@ -2370,16 +2370,16 @@ button:hover {
 @media (max-width: 600px) {
     .memories-nailong-wave,
     .memories-nailong-hoodie {
-        width: 70px;
+        width: 65px;
     }
 
     .memories-nailong-wave {
         top: 75px;
-        left: -15px;
+        left: -10px;
     }
 
     .memories-nailong-hoodie {
-        right: -15px;
+        right: -10px;
         bottom: 20px;
     }
 }
