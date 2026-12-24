@@ -2395,7 +2395,7 @@ button:hover {
 
 .memory-nailong {
     position: absolute;
-    width: 85px;
+    width: 45px;
     height: auto;
     object-fit: contain;
     z-index: 20;
@@ -2405,30 +2405,30 @@ button:hover {
 
 /* FOTO PERTAMA */
 .memory-nailong-one {
-    top: -35px;
-    right: -30px;
+    top: -15px;
+    right: -15px;
 }
 
 /* FOTO KEENAM */
 .memory-nailong-two {
-    bottom: -35px;
-    left: -30px;
+    bottom: -15px;
+    left: -15px;
     animation-delay: 1.5s;
 }
 
-/* HP */
+/* TAMPILAN HP */
 @media (max-width: 600px) {
     .memory-nailong {
-        width: 65px;
+        width: 38px;
     }
 
     .memory-nailong-one {
-        top: -25px;
-        right: -15px;
+        top: -12px;
+        right: -10px;
     }
 
     .memory-nailong-two {
-        bottom: -25px;
-        left: -15px;
+        bottom: -12px;
+        left: -10px;
     }
 }
