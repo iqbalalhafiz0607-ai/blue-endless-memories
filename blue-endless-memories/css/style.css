@@ -2232,3 +2232,46 @@ button:hover {
         bottom: -45px;
     }
 }
+
+/* NAILONG PADA GIFT MESSAGE */
+.gift-message {
+    position: relative;
+    overflow: visible;
+    isolation: isolate;
+}
+
+.gift-message .nailong-sticker {
+    position: absolute;
+    width: 130px;
+    height: auto;
+    z-index: 10;
+    pointer-events: none;
+    animation: nailongFloat 3s ease-in-out infinite;
+}
+
+.gift-message .nailong-wave {
+    top: -65px;
+    left: -75px;
+}
+
+.gift-message .nailong-hoodie {
+    right: -75px;
+    bottom: -65px;
+    animation-delay: 1.5s;
+}
+
+@media (max-width: 600px) {
+    .gift-message .nailong-sticker {
+        width: 85px;
+    }
+
+    .gift-message .nailong-wave {
+        top: -45px;
+        left: -25px;
+    }
+
+    .gift-message .nailong-hoodie {
+        right: -25px;
+        bottom: -45px;
+    }
+}
