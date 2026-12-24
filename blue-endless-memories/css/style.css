@@ -2424,3 +2424,34 @@ button:hover {
         max-width: 68px;
     }
 }
+
+
+/* =================================
+   NAILONG - FINAL SURPRISE
+================================= */
+
+.final-message {
+    position: relative;
+    overflow: visible;
+}
+
+.final-nailong-sticker {
+    position: absolute;
+    width: 95px;
+    height: auto;
+    object-fit: contain;
+    right: -45px;
+    bottom: -35px;
+    z-index: 10;
+    pointer-events: none;
+    animation: nailongFloat 3s ease-in-out infinite;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .final-nailong-sticker {
+        width: 70px;
+        right: -15px;
+        bottom: -25px;
+    }
+}
