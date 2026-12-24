@@ -2275,3 +2275,47 @@ button:hover {
         bottom: -45px;
     }
 }
+
+/* NAILONG SECRET MESSAGE */
+.secret-letter {
+    position: relative;
+    overflow: visible;
+    isolation: isolate;
+}
+
+.secret-letter .nailong-sticker {
+    position: absolute;
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    z-index: 10;
+    pointer-events: none;
+    animation: nailongFloat 3s ease-in-out infinite;
+}
+
+.secret-letter .nailong-wave {
+    top: -55px;
+    left: -85px;
+}
+
+.secret-letter .nailong-hoodie {
+    right: -85px;
+    bottom: -55px;
+    animation-delay: 1.5s;
+}
+
+@media (max-width: 600px) {
+    .secret-letter .nailong-sticker {
+        width: 80px;
+    }
+
+    .secret-letter .nailong-wave {
+        top: -40px;
+        left: -15px;
+    }
+
+    .secret-letter .nailong-hoodie {
+        right: -15px;
+        bottom: -40px;
+    }
+}
