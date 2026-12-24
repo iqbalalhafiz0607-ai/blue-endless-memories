@@ -423,8 +423,7 @@ const closeLightbox = document.getElementById("closeLightbox");
 const prevMemory = document.getElementById("prevMemory");
 const nextMemory = document.getElementById("nextMemory");
 
-const memoryImages = document.querySelectorAll(".memory-card img");
-
+const memoryImages = document.querySelectorAll(".memory-card img.memory-photo");
 let currentMemoryIndex = 0;
 let previousBodyOverflow = "";
 
