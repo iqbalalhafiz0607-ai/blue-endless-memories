@@ -2383,3 +2383,52 @@ button:hover {
         bottom: 20px;
     }
 }
+
+/* =================================
+   NAILONG MENEMPEL DI FOTO
+================================= */
+
+.memory-card-nailong {
+    position: relative;
+    overflow: visible;
+}
+
+.memory-nailong {
+    position: absolute;
+    width: 85px;
+    height: auto;
+    object-fit: contain;
+    z-index: 20;
+    pointer-events: none;
+    animation: nailongFloat 3s ease-in-out infinite;
+}
+
+/* FOTO PERTAMA */
+.memory-nailong-one {
+    top: -35px;
+    right: -30px;
+}
+
+/* FOTO KEENAM */
+.memory-nailong-two {
+    bottom: -35px;
+    left: -30px;
+    animation-delay: 1.5s;
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .memory-nailong {
+        width: 65px;
+    }
+
+    .memory-nailong-one {
+        top: -25px;
+        right: -15px;
+    }
+
+    .memory-nailong-two {
+        bottom: -25px;
+        left: -15px;
+    }
+}
