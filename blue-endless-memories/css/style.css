@@ -2383,7 +2383,10 @@ button:hover {
         bottom: 20px;
     }
 }
-/* NAILONG MINI DI FOTO */
+
+/* =================================
+   NAILONG MENEMPEL DI FOTO
+================================= */
 
 .memory-card.memory-card-nailong {
     position: relative;
@@ -2391,33 +2394,33 @@ button:hover {
 }
 
 .memory-card.memory-card-nailong img.memory-nailong {
-    width: 65px !important;
-    max-width: 65px;
+    position: absolute;
+    width: 85px !important;
+    max-width: 85px;
     height: auto;
     object-fit: contain;
     z-index: 20;
-    position: absolute;
     pointer-events: none;
     animation: nailongFloat 3s ease-in-out infinite;
 }
 
 /* FOTO PERTAMA */
 .memory-card.memory-card-nailong img.memory-nailong-one {
-    top: -12px;
-    right: -10px;
+    top: -16px;
+    right: -14px;
 }
 
 /* FOTO KEENAM */
 .memory-card.memory-card-nailong img.memory-nailong-two {
-    bottom: -12px;
-    left: -10px;
+    bottom: -16px;
+    left: -14px;
     animation-delay: 1.5s;
 }
 
 /* RESPONSIVE */
 @media (max-width: 600px) {
     .memory-card.memory-card-nailong img.memory-nailong {
-        width: 52px !important;
-        max-width: 52px;
+        width: 68px !important;
+        max-width: 68px;
     }
 }
