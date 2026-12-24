@@ -41,7 +41,8 @@ const backToMemories = document.getElementById("backToMemories");
 
 const backgroundMusic = document.getElementById("backgroundMusic");
 const musicToggle = document.getElementById("musicToggle");
-const backToSecret = document.getElementById("backToSecret");
+const viewMemoriesAgain = document.getElementById("viewMemoriesAgain");
+const backToPassword = document.getElementById("backToPassword");
 
 
 
@@ -692,9 +693,16 @@ if (continueToFinal) {
     });
 }
 
-// BACK TO SECRET MESSAGE
-if (backToSecret) {
-    backToSecret.addEventListener("click", function() {
-        showPage(secretMessagePage);
+// LIHAT KENANGAN KEMBALI
+if (viewMemoriesAgain) {
+    viewMemoriesAgain.addEventListener("click", function() {
+        showPage(memoriesPage);
+    });
+}
+
+// KEMBALI KE HALAMAN PASSWORD
+if (backToPassword) {
+    backToPassword.addEventListener("click", function() {
+        showPage(passwordPage);
     });
 }

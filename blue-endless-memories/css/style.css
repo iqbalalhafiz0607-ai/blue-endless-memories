@@ -2150,3 +2150,24 @@ button:hover {
     position: relative;
     z-index: 10;
 }
+
+/* FINAL PAGE NAVIGATION */
+.final-navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+.page-back-button {
+    display: inline-block;
+    width: fit-content;
+    min-width: 150px;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 12px 28px;
+    text-align: center;
+}
