@@ -2383,17 +2383,19 @@ button:hover {
         bottom: 20px;
     }
 }
-/* NAILONG MINI DI FOTO */
 
-.memory-card.memory-card-nailong {
+/* =================================
+   NAILONG MENEMPEL DI FOTO
+================================= */
+
+.memory-card-nailong {
     position: relative;
     overflow: visible;
 }
 
-.memory-card.memory-card-nailong img.memory-nailong {
+.memory-nailong {
     position: absolute;
-    width: 32px !important;
-    max-width: 32px;
+    width: 45px;
     height: auto;
     object-fit: contain;
     z-index: 20;
@@ -2402,22 +2404,31 @@ button:hover {
 }
 
 /* FOTO PERTAMA */
-.memory-card.memory-card-nailong img.memory-nailong-one {
-    top: -12px;
-    right: -10px;
+.memory-nailong-one {
+    top: -15px;
+    right: -15px;
 }
 
 /* FOTO KEENAM */
-.memory-card.memory-card-nailong img.memory-nailong-two {
-    bottom: -12px;
-    left: -10px;
+.memory-nailong-two {
+    bottom: -15px;
+    left: -15px;
     animation-delay: 1.5s;
 }
 
-/* RESPONSIVE */
+/* TAMPILAN HP */
 @media (max-width: 600px) {
-    .memory-card.memory-card-nailong img.memory-nailong {
-        width: 28px !important;
-        max-width: 28px;
+    .memory-nailong {
+        width: 38px;
+    }
+
+    .memory-nailong-one {
+        top: -12px;
+        right: -10px;
+    }
+
+    .memory-nailong-two {
+        bottom: -12px;
+        left: -10px;
     }
 }
