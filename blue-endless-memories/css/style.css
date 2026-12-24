@@ -2276,16 +2276,21 @@ button:hover {
     }
 }
 
-/* NAILONG SECRET MESSAGE */
+/* =================================
+   NAILONG SECRET MESSAGE - FIX
+================================= */
+
 .secret-letter {
     position: relative;
     overflow: visible;
     isolation: isolate;
+    padding-top: 85px;
+    padding-bottom: 85px;
 }
 
 .secret-letter .nailong-sticker {
     position: absolute;
-    width: 130px;
+    width: 100px;
     height: auto;
     object-fit: contain;
     z-index: 10;
@@ -2293,29 +2298,37 @@ button:hover {
     animation: nailongFloat 3s ease-in-out infinite;
 }
 
+/* NAILONG KIRI ATAS */
 .secret-letter .nailong-wave {
-    top: -55px;
-    left: -85px;
+    top: 5px;
+    left: 10px;
 }
 
+/* NAILONG KANAN BAWAH */
 .secret-letter .nailong-hoodie {
-    right: -85px;
-    bottom: -55px;
+    right: 10px;
+    bottom: 5px;
     animation-delay: 1.5s;
 }
 
+/* TAMPILAN HP */
 @media (max-width: 600px) {
+    .secret-letter {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
     .secret-letter .nailong-sticker {
-        width: 80px;
+        width: 75px;
     }
 
     .secret-letter .nailong-wave {
-        top: -40px;
-        left: -15px;
+        top: 5px;
+        left: 5px;
     }
 
     .secret-letter .nailong-hoodie {
-        right: -15px;
-        bottom: -40px;
+        right: 5px;
+        bottom: 5px;
     }
 }
