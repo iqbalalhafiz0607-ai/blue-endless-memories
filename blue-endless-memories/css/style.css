@@ -2332,3 +2332,54 @@ button:hover {
         bottom: 5px;
     }
 }
+
+/* =================================
+   NAILONG - OUR MEMORIES
+================================= */
+
+.memories-content {
+    position: relative;
+    overflow: visible;
+}
+
+.memories-nailong-wave,
+.memories-nailong-hoodie {
+    position: absolute;
+    width: 105px;
+    height: auto;
+    object-fit: contain;
+    z-index: 5;
+    pointer-events: none;
+    animation: nailongFloat 3s ease-in-out infinite;
+}
+
+/* KIRI ATAS */
+.memories-nailong-wave {
+    top: 100px;
+    left: -120px;
+}
+
+/* KANAN BAWAH */
+.memories-nailong-hoodie {
+    right: -120px;
+    bottom: 50px;
+    animation-delay: 1.5s;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .memories-nailong-wave,
+    .memories-nailong-hoodie {
+        width: 70px;
+    }
+
+    .memories-nailong-wave {
+        top: 75px;
+        left: -15px;
+    }
+
+    .memories-nailong-hoodie {
+        right: -15px;
+        bottom: 20px;
+    }
+}

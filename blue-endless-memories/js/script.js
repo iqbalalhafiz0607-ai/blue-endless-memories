@@ -107,7 +107,7 @@ function startWelcomeTyping() {
     const messages = [
         {
             element: title,
-            text: "Alloww Sayangg 🫶🏻"
+            text: "Alloww Sayangg"
         },
         {
             element: subtitle,
